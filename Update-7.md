@@ -1,3 +1,3 @@
 # ANN training demo
 
-[Video](https://www.youtube.com/watch?v=wHm334NyYOk)
+[Learn how to kick](https://www.youtube.com/watch?v=wHm334NyYOk)
