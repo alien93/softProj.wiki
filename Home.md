@@ -3,3 +3,4 @@
 * [Visual representation of joint manipulation](https://github.com/alien93/softProj/wiki/Update-3)
 * [Gravity](https://github.com/alien93/softProj/wiki/Update-4)
 * [Demo](https://github.com/alien93/softProj/wiki/Update-5)
+* [ANN](https://github.com/alien93/softProj/wiki/Update-6)
