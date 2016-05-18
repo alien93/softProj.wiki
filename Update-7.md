@@ -1,4 +1,4 @@
 # ANN training demo
 
-[Learn how to kick](https://www.youtube.com/watch?v=wHm334NyYOk)
-[Trying To Make A First Step](https://www.youtube.com/watch?v=mV7Sq4HEBas)
+* [Learn how to kick](https://www.youtube.com/watch?v=wHm334NyYOk)
+* [Trying To Make A First Step](https://www.youtube.com/watch?v=mV7Sq4HEBas)
