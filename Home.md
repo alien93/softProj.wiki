@@ -1,5 +1,5 @@
 * [URDF tag models and grid](https://github.com/alien93/softProj/wiki/Update-1)
-* [Parsing URDF file and displaying robot model](https://github.com/alien93/softProj/wiki/Update-2)
+* [Parsing URDF file and displaying robot models](https://github.com/alien93/softProj/wiki/Update-2)
 * [Visual representation of joint manipulation](https://github.com/alien93/softProj/wiki/Update-3)
 * [Gravity](https://github.com/alien93/softProj/wiki/Update-4)
 * [Demo](https://github.com/alien93/softProj/wiki/Update-5)
