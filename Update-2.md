@@ -1,4 +1,4 @@
-# Parsing URDF file and displaying robot model
+# Parsing URDF file and displaying robot models
 
 ## Examples:
 ### neo_test1.urdf
